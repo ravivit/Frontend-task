@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Schools Exhibition | Discover Gurugram's Top Schools</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1 class="logo__text">Premier Schools Exhibition</h1>
+                </div>
+                <nav class="header__nav" aria-label="Main navigation">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                        <li class="nav__item"><a href="#schools" class="nav__link">Schools</a></li>
+                        <li class="nav__item"><a href="#features" class="nav__link">Features</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="header__menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home" aria-label="Hero section">
+            <div class="container">
+                <div class="hero__content">
+                    <!-- Left Text Content -->
+                    <div class="hero__text">
+                        <h1 class="hero__title">Discover Gurugram's Top 30+ Schools</h1>
+                        <h2 class="hero__subtitle">ALL IN ONE PLACE</h2>
+                        
+                        <div class="hero__details">
+                            <div class="detail__item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <p>Apparel House, Sec 44, Gurugram</p>
+                            </div>
+                            <div class="detail__item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <p>2-3 August 2025</p>
+                            </div>
+                            <div class="detail__item">
+                                <i class="fas fa-clock"></i>
+                                <p>Sat-Sun | 10AM - 6PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Form -->
+                    <div class="hero__form">
+                        <div class="form__header">
+                            <h3 class="form__title">Enquire Now</h3>
+                        </div>
+                        <form class="enquiry-form" id="enquiryForm" aria-label="Enquiry form">
+                            <div class="form__group">
+                                <label for="parent-name" class="form__label">Parents Name</label>
+                                <input type="text" id="parent-name" class="form__input" placeholder="Enter your name" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="phone" class="form__label">Phone number</label>
+                                <input type="tel" id="phone" class="form__input" placeholder="Enter your phone number" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="grade" class="form__label">Which grade are you looking for?</label>
+                                <select id="grade" class="form__select" required>
+                                    <option value="" disabled selected>Select grade</option>
+                                    <option value="nursery">Nursery</option>
+                                    <option value="kg">Kindergarten</option>
+                                    <option value="1-5">Class 1-5</option>
+                                    <option value="6-8">Class 6-8</option>
+                                    <option value="9-10">Class 9-10</option>
+                                    <option value="11-12">Class 11-12</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" class="form__submit">
+                                <span>SUBMIT</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted Stats Section -->
+        <section class="stats" aria-label="Trust statistics">
+            <div class="container">
+                <div class="stats__grid">
+                    <div class="stat__item">
+                        <div class="stat__number">1 Million+</div>
+                        <div class="stat__label">Parents</div>
+                        <p class="stat__description">Trusted by</p>
+                    </div>
+                    
+                    <div class="stat__item">
+                        <div class="stat__number">22+ Years</div>
+                        <div class="stat__label">of Legacy</div>
+                        <p class="stat__description">Experience</p>
+                    </div>
+                    
+                    <div class="stat__item">
+                        <div class="stat__number">500+</div>
+                        <div class="stat__label">Participating Schools</div>
+                        <p class="stat__description">Across India</p>
+                    </div>
+                    
+                    <div class="stat__item">
+                        <div class="stat__number">17 Cities</div>
+                        <div class="stat__label">Across the Globe</div>
+                        <p class="stat__description">International Presence</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features" aria-label="Exhibition features">
+            <div class="container">
+                <h2 class="section__title">What Makes This Exhibition a Must-Visit</h2>
+                
+                <div class="features__grid">
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="feature__title">Interact Directly with School Heads</h3>
+                        <p class="feature__description">Get answers straight from the experts</p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3 class="feature__title">Compare Curriculum & Pedagogy</h3>
+                        <p class="feature__description">Understand the differences between CBSE, ICSE, IB, Cambridge, Finnish & more</p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-rupee-sign"></i>
+                        </div>
+                        <h3 class="feature__title">Get Exclusive Fee Structures & Offers</h3>
+                        <p class="feature__description">Access transparent information and avail offers</p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h3 class="feature__title">Explore Schools Offerings</h3>
+                        <p class="feature__description">Preview infrastructure, co-curricular, teaching methodology and culture</p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="feature__title">On-site Course Guidance</h3>
+                        <p class="feature__description">Save the application guidance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Participating Schools Section -->
+        <section class="schools" id="schools" aria-label="Participating schools">
+            <div class="container">
+                <h2 class="section__title">Participating Schools</h2>
+                
+                <!-- School Logos Animation -->
+                <div class="logos__container" aria-label="School logos marquee">
+                    <div class="logos__track">
+                        <!-- Logos will be duplicated for continuous animation -->
+                        <div class="logo__item">SHEEVA BABY SCHOOL</div>
+                        <div class="logo__item">Kings College India</div>
+                        <div class="logo__item">Delhi Public School</div>
+                        <div class="logo__item">The Shri Ram School</div>
+                        <div class="logo__item">GD Goenka</div>
+                        <div class="logo__item">Heritage School</div>
+                        <div class="logo__item">Lotus Valley</div>
+                        <div class="logo__item">Pathways School</div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="logo__item">SHEEVA BABY SCHOOL</div>
+                        <div class="logo__item">Kings College India</div>
+                        <div class="logo__item">Delhi Public School</div>
+                        <div class="logo__item">The Shri Ram School</div>
+                        <div class="logo__item">GD Goenka</div>
+                        <div class="logo__item">Heritage School</div>
+                        <div class="logo__item">Lotus Valley</div>
+                        <div class="logo__item">Pathways School</div>
+                    </div>
+                </div>
+                
+                <div class="schools__intro">
+                    <h3 class="schools__subtitle">Choose the School That Fits You Best</h3>
+                    <div class="schools__categories">
+                        <span class="category__item">Pre-Schools & Early Learning Centres</span>
+                        <span class="category__item">K–12 CBSE Day Schools</span>
+                        <span class="category__item">Heritage to New Age Schools</span>
+                        <span class="category__item">International Curriculum Schools</span>
+                        <span class="category__item">Offering IB, Cambridge, Finnish and other</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opportunities Section -->
+        <section class="opportunities" aria-label="Opportunities for parents">
+            <div class="container">
+                <div class="opportunities__content">
+                    <h2 class="opportunities__title">Exciting Opportunities for Parents!</h2>
+                    <p class="opportunities__text">Pre-schedule Your School Appointments To Avoid Rush</p>
+                    <button class="opportunities__btn">Book Your Slot Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" id="contact">
+            <div class="container">
+                <div class="footer__content">
+                    <div class="footer__brand">
+                        <h3 class="footer__title">Premier Schools Exhibition</h3>
+                        <p class="footer__tagline">Connecting Parents with the Best Schools</p>
+                    </div>
+                    
+                    <div class="footer__contact">
+                        <div class="contact__item">
+                            <h4 class="contact__title">Corporate Office:</h4>
+                            <p class="contact__text">Suite B-5, Ballygunge Park Tower, 678 Ballygunge Circular Road, Kolkata - 700019</p>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <h4 class="contact__title">Ahmedabad Office:</h4>
+                            <p class="contact__text">12/AA, Swastik Chambers, Near CU Shah College, Ashram Road, Ahmedabad - 380009</p>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <h4 class="contact__title">Call us on</h4>
+                            <div class="contact__phones">
+                                <a href="tel:9674805912" class="contact__phone">9674805912</a>
+                                <a href="tel:9674585012" class="contact__phone">9674585012</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="footer__social">
+                        <h4 class="social__title">Follow us on</h4>
+                        <div class="social__icons">
+                            <a href="#" class="social__link" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social__link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social__link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social__link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer__bottom">
+                    <p class="copyright">Copyright © 2025 | All rights reserved. Premier Schools Exhibition</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
